@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <link rel="shortcut icon" href="/media/25748.jpg">
+
+
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+background: rgb(92, 80, 255);
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 25px;
+    }
+.container{
+    width: 400px;
+text-align: center;
+padding: 25px;
+background:greenyellow;
+border-radius: 15px;
+box-shadow: blueviolet;
+}
+input, select{width: 45;
+    padding: 10px;
+    margin: 8px ;
+    border-radius: 20px;
+    font-size: 15px;
+}
+input::placeholder{
+    color: blue; 
+    font-size: 15px;
+    }
+.btn{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 15px;
+}
+.btn-clear{
+    background:red;
+    color:white;
+    }
+.btn-submit{
+    background: green;
+    color :white;
+}
+.gender-group{
+    margin: 10px;
+    text-align: left;
+    padding: left-10px;
+}
+textarea{
+    height: 25px;
+    resize: none;
+    border-radius: 13px;
+    text-align: center;
+    
+}
+</style>
+</head>
+<body>
+
+  <div class="container" >
+
+    
+        <h2>Registration form</h2>
+        <form>
+       
+        <label class="">Name : 
+         <input type="text" name="name"  placeholder="Name" aria-required>
+        </label><br><br>
+       
+         <label class="" >Reg :  
+         <input type="text"name="reg" placeholder="Reg number" required>
+         </label><br><br>
+        <label>Gender:
+            <input type="radio" name="gender" value="female">Female
+            <input type="radio"name="gender" value="male">Male
+         </label><br><br>
+         <label>School:
+    <select id="school" name="school">
+    <option value=""disabled selected>select school</option>
+    <option value="sci">SCI</option>
+    <option value="sobe">SOBE</option>
+    <option value="med">MED<Option>
+    <option value="eng">ENG</option>
+    <option value="sedu">SEDU</option>
+    <option value="eds">EDS</option>
+             </select><br>
+        </label><br><br>
+        <label>Course:
+         <textarea  name="course" placeholder="Enter course"maxlength="50"row="3"></textarea> <br>  
+        </label><br><br>
+        <label>DOB:
+            <input type="date" name="dob"><br>
+        </label><br><br>
+        <div>
+            <button type="reset" class="btn btn-clear">Clear</button>
+             <button type="submit"class="btn btn-submit">Submit</button>
+        </div>
+ </form>
+ </div>  
+ </body>
+ </html>
+
+git init
+git add  .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Oduorhellen/registration-form.git
+git push -u origin main
